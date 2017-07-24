@@ -14,11 +14,9 @@
 
 ## `/api/campaigns`
 ### GET
-* Get the list of all campaigns
-* Request format:
-  ```
-  ```
-* Response format:  
+* **Description:** Get the list of all campaigns
+  
+  Response body:  
   ```
   [
     {
@@ -37,11 +35,9 @@
 
 ## `/api/campaigns/:campaign`
 ### GET
-* Get one campaign by name
-* Request format:
-  ```
-  ```
-* Response format:  
+* **Description:** Get one campaign by name
+  
+  **Response body**:  
   ```
   {
     "id": 1,
@@ -50,35 +46,31 @@
   }
   ```
 ### PUT
-* Request format:
-  ```
-  ```
-* Response format:  
+* **Description:**
+  
+  **Response body**:  
   ```
   ```
 ### DELETE
-* Request format:
-  ```
-  ```
-* Response format:  
+* **Description:**
+  
+  **Response body**:  
   ```
   ```
 
 ## `/api/campaigns/:campaign/players`
 ### GET
-* Request format:
-  ```
-  ```
-* Response format:  
+* **Description:**
+  
+  **Response body**:  
   ```
   ```
 
 ## `/api/campaigns/:campaign/players/:player`
 ### GET
-* Request format:
-  ```
-  ```
-* Response format:  
+* **Description:**
+  
+  **Response body**:  
   ```
   {
     "id": 1,
@@ -90,16 +82,14 @@
   }
   ```
 ### PUT
-* Request format:
-  ```
-  ```
-* Response format:  
+* **Description:**
+  
+  **Response body**:  
   ```
   ```
 ### DELETE
-* Request format:
-  ```
-  ```
-* Response format:  
+* **Description:**
+  
+  **Response body**:  
   ```
   ```
