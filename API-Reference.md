@@ -1,16 +1,16 @@
 # Routes
-* [`/api/campaigns`](#apicampaigns)
-  * [`GET`](#get)
-* [`/api/campaigns/:campaign`](#apicampaignscampaign)
-  * [`GET`](#get-1)
-  * [`PUT`](#put)
-  * [`DELETE`](#del)
-* [`/api/campaigns/:campaign/players`](#apicampaignscampaignplayers)
-  * [`GET`](#get-2)
-* [`/api/campaigns/:campaign/players/:player`](#apicampaignscampaignplayersplayer)
-  * [`GET`](#get-3)
-  * [`PUT`](#put-1)
-  * [`DELETE`](#del-1)
+>* [`/api/campaigns`](#apicampaigns)
+>   * [`GET`](#get)
+>* [`/api/campaigns/:campaign`](#apicampaignscampaign)
+>   * [`GET`](#get-1)
+>   * [`PUT`](#put)
+>   * [`DELETE`](#del)
+>* [`/api/campaigns/:campaign/players`](#apicampaignscampaignplayers)
+>   * [`GET`](#get-2)
+>* [`/api/campaigns/:campaign/players/:player`](#apicampaignscampaignplayersplayer)
+>   * [`GET`](#get-3)
+>   * [`PUT`](#put-1)
+>   * [`DELETE`](#del-1)
 
 ## `/api/campaigns`
 ### GET
