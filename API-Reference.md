@@ -16,7 +16,7 @@
 ### GET
 * **Description:** Get the list of all campaigns
   
-  Response body:  
+  **Response body:**  
   ```
   [
     {
